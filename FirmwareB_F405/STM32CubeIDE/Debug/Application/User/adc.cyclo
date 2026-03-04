@@ -1,0 +1,4 @@
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/adc.c:31:6:MX_ADC1_Init	7
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/adc.c:122:6:MX_ADC2_Init	4
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/adc.c:186:6:HAL_ADC_MspInit	3
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/adc.c:250:6:HAL_ADC_MspDeInit	3

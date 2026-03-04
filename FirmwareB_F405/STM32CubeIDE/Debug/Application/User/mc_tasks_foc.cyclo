@@ -1,0 +1,7 @@
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/mc_tasks_foc.c:359:13:FOC_Clear	1
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/mc_tasks_foc.c:79:13:FOC_Init	1
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/mc_tasks_foc.c:143:6:TSK_MF_StopProcessing	1
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/mc_tasks_foc.c:393:13:FOC_InitAdditionalMethods	1
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/mc_tasks_foc.c:416:13:FOC_CalcCurrRef	2
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/mc_tasks_foc.c:162:13:TSK_MediumFrequencyTaskM1	21
+D:/7. ITS/1. Project/PBL - Dynamics/Firmware Baru/mcudyn/Src/mc_tasks_foc.c:471:16:FOC_HighFrequencyTask	4

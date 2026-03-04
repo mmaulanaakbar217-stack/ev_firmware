@@ -1,0 +1,7 @@
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/mc_tasks_foc.c:359:13:FOC_Clear	16	static
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/mc_tasks_foc.c:79:13:FOC_Init	24	static
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/mc_tasks_foc.c:143:6:TSK_MF_StopProcessing	8	static
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/mc_tasks_foc.c:393:13:FOC_InitAdditionalMethods	0	static
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/mc_tasks_foc.c:416:13:FOC_CalcCurrRef	24	static,ignoring_inline_asm
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/mc_tasks_foc.c:162:13:TSK_MediumFrequencyTaskM1	24	static
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/mc_tasks_foc.c:471:16:FOC_HighFrequencyTask	48	static

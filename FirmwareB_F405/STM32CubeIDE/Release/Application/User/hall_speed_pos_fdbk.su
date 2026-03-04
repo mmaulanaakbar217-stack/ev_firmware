@@ -1,0 +1,6 @@
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/hall_speed_pos_fdbk.c:92:13:HALL_Init	12	static
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/hall_speed_pos_fdbk.c:200:13:HALL_Clear	16	static
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/hall_speed_pos_fdbk.c:266:16:HALL_CalcElAngle	12	static
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/hall_speed_pos_fdbk.c:331:13:HALL_CalcAvrgMecSpeedUnit	16	static
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/hall_speed_pos_fdbk.c:421:14:HALL_TIMx_CC_IRQHandler	24	static
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/hall_speed_pos_fdbk.c:784:14:HALL_TIMx_UP_IRQHandler	16	static

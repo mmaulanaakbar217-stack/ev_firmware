@@ -1,0 +1,5 @@
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/regular_conversion_manager.c:122:6:RCM_RegisterRegConv	4	static,ignoring_inline_asm
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/regular_conversion_manager.c:184:6:RCM_ExecNextConv	4	static,ignoring_inline_asm
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/regular_conversion_manager.c:222:6:RCM_ReadOngoingConv	8	static
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/regular_conversion_manager.c:265:10:RCM_ExecRegularConv	4	static,ignoring_inline_asm
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/regular_conversion_manager.c:307:6:RCM_WaitForConv	0	static

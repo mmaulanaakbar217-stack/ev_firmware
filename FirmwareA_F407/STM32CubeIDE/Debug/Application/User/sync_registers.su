@@ -1,0 +1,5 @@
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/sync_registers.c:33:9:RI_SetRegisterGlobal	4	static
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/sync_registers.c:167:9:RI_SetRegisterMotor1	24	static
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/sync_registers.c:526:9:RI_GetRegisterGlobal	8	static
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/sync_registers.c:671:11:RI_GetRegisterMotor1	80	static
+C:/Users/muham/.st_workbench/projects/mcudynv1/Src/sync_registers.c:1145:9:RI_MovString	4	static

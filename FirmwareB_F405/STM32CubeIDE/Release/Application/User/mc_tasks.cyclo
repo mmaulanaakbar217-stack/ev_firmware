@@ -1,0 +1,11 @@
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:85:13:MCboot	2
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:245:13:TSK_SetChargeBootCapDelayM1	1
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:256:13:TSK_ChargeBootCapDelayHasElapsedM1	1
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:272:13:TSK_SetStopPermanencyTimeM1	1
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:283:13:TSK_StopPermanencyTimeHasElapsedM1	1
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:309:16:TSK_HighFrequencyTask	2
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:364:13:TSK_SafetyTask_PWMOFF	3
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:341:13:TSK_SafetyTask	2
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:158:13:MC_RunMotorControlTasks	7
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:422:13:TSK_HardwareFaultTask	1
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks.c:438:13:mc_lock_pins	1

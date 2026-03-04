@@ -1,0 +1,4 @@
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/adc.c:31:6:MX_ADC1_Init	7
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/adc.c:122:6:MX_ADC2_Init	4
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/adc.c:186:6:HAL_ADC_MspInit	3
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/adc.c:250:6:HAL_ADC_MspDeInit	3

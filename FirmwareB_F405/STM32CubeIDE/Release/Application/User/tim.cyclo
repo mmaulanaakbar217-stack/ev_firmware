@@ -1,0 +1,7 @@
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/tim.c:105:6:MX_TIM3_Init	5
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/tim.c:154:6:HAL_TIM_PWM_MspInit	2
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/tim.c:170:6:HAL_TIM_Base_MspInit	2
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/tim.c:200:6:HAL_TIM_MspPostInit	2
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/tim.c:31:6:MX_TIM1_Init	8
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/tim.c:241:6:HAL_TIM_PWM_MspDeInit	2
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/tim.c:257:6:HAL_TIM_Base_MspDeInit	2

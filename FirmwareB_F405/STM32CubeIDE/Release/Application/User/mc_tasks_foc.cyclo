@@ -1,0 +1,7 @@
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks_foc.c:359:13:FOC_Clear	1
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks_foc.c:79:13:FOC_Init	1
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks_foc.c:143:6:TSK_MF_StopProcessing	1
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks_foc.c:393:13:FOC_InitAdditionalMethods	1
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks_foc.c:416:13:FOC_CalcCurrRef	2
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks_foc.c:162:13:TSK_MediumFrequencyTaskM1	21
+C:/Users/muham/.st_workbench/projects/mcudyn/Src/mc_tasks_foc.c:471:16:FOC_HighFrequencyTask	4
